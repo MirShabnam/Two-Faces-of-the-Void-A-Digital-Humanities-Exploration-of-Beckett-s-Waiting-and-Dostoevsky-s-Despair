@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: If you use this repository, please cite it.
+title: Waiting for Godot vs Notes from Underground — A Digital Humanities Comparative Study
+authors:
+  - name: Eprene
+version: "1.0.0"
+date-released: "2025-11-01"
+license: MIT
+repository-code: https://github.com/your-username/Godot-vs-Notes-DH-Study
